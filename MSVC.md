@@ -1,4 +1,4 @@
-# Performance Ideas
+# Performance
 https://devblogs.microsoft.com/cppblog/visual-studio-2017-throughput-improvements-and-advice/
 
 https://devblogs.microsoft.com/cppblog/vc-tip-get-detailed-build-throughput-diagnostics-using-msbuild-compiler-and-linker/
