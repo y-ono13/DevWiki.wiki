@@ -1,3 +1,7 @@
+# Lint
+https://devblogs.microsoft.com/cppblog/intellisense-code-linter-for-cpp/
+
+
 # Performance
 https://devblogs.microsoft.com/cppblog/visual-studio-2017-throughput-improvements-and-advice/
 
